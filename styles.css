@@ -57,3 +57,6 @@ nav a.on{border-color:var(--navy)}nav a.btn{border:0;padding:13px 24px;color:#ff
 .card.pharma .ic{color:#ce2020}.card.energy .ic{color:#d9822b}.card.comm .ic{color:#1a1415}
 .card:has(.card-img:not(.static)){padding-right:40%}.card:has(.card-img:not(.static)) p{max-width:none}
 @media(max-width:900px){.card:has(.card-img:not(.static)){padding-right:40%}}
+
+/* Stock image rendering */
+.ph img{display:block;width:100%;height:100%;min-height:inherit;object-fit:cover;border-radius:inherit}.hero-img img{width:100%;height:100%;object-fit:cover}.card-img img{width:100%;height:100%;object-fit:cover}.map img{width:100%;height:100%;min-height:300px;object-fit:cover;opacity:.9}
